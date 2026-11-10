@@ -661,7 +661,7 @@ tracker_endpoint (int argc, const char **argv)
 
 	connection = tracker_sparql_connection_new (0, database, ontology, NULL, &error);
 	g_object_unref (ontology);
-	g_object_unref (database);
+	g_clear_object (&database);
 
 	if (!connection) {
 		g_printerr ("%s\n", error->message);
