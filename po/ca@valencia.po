@@ -14,7 +14,7 @@ msgstr ""
 "Project-Id-Version: Tracker\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/tinysparql/issues/\n"
 "POT-Creation-Date: 2026-11-25 19:38+0000\n"
-"PO-Revision-Date: 2026-12-03 13:13+0000\n"
+"PO-Revision-Date: 2026-12-03 18:09+0000\n"
 "Last-Translator: Xavi Ivars <xavi.ivars@gmail.com>\n"
 "Language-Team: Catalan <tradgnome@softcatala.org>\n"
 "Language: ca@valencia\n"
@@ -36,7 +36,7 @@ msgstr "DIR"
 
 #: src/cli/tracker-endpoint.c:62
 msgid "Specify the DBus name of this endpoint"
-msgstr "Especifica el nom DBus d'aquest extrem"
+msgstr "Especifica el nom DBus d'este extrem"
 
 #: src/cli/tracker-endpoint.c:63 src/cli/tracker-endpoint.c:67
 msgid "NAME"
@@ -44,11 +44,11 @@ msgstr "NOM"
 
 #: src/cli/tracker-endpoint.c:66
 msgid "Specify the ontology name used in this endpoint"
-msgstr "Especifica el nom d'ontologia usat en aquest extrem"
+msgstr "Especifica el nom d'ontologia usat en este extrem"
 
 #: src/cli/tracker-endpoint.c:70
 msgid "Specify a path to an ontology to be used in this endpoint"
-msgstr "Especifica un camí a una ontologia que s'utilitzarà en aquest extrem"
+msgstr "Especifica un camí a una ontologia que s'utilitzarà en este extrem"
 
 #: src/cli/tracker-endpoint.c:74
 msgid "HTTP port"
@@ -142,7 +142,7 @@ msgid ""
 "on a message bus."
 msgstr ""
 "S'ha creat una base de dades nova. Utilitzeu l'opció «--dbus-service» per a "
-"compartir aquesta base de dades en un bus de missatges."
+"compartir esta base de dades en un bus de missatges."
 
 #: src/cli/tracker-export.c:47 src/cli/tracker-import.c:47
 #: src/cli/tracker-import.c:62 src/cli/tracker-import.c:63
@@ -185,7 +185,7 @@ msgstr "Format TriG d'eixida que inclou informació del gràfic amb nom"
 
 #: src/cli/tracker-export.c:66 src/cli/tracker-export.c:67
 msgid "IRI"
-msgstr "IRI"
+msgstr "IRE"
 
 #. TRANSLATORS: Those are commandline arguments
 #: src/cli/tracker-export.c:95 src/cli/tracker-import.c:91
@@ -337,8 +337,7 @@ msgstr ""
 
 #: src/cli/tracker-main.c:69
 msgid "Get help on how to use TinySPARQL and any of these commands"
-msgstr ""
-"Obteniu ajuda de com utilitzar el TinySPARQL i qualsevol d'aquestes ordres"
+msgstr "Obteniu ajuda de com utilitzar el TinySPARQL i qualsevol d'estes ordres"
 
 #: src/cli/tracker-main.c:70
 msgid "Create a SPARQL endpoint"
