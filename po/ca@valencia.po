@@ -13,16 +13,16 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Tracker\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/tinysparql/issues/\n"
-"POT-Creation-Date: 2026-03-17 13:27+0000\n"
-"PO-Revision-Date: 2026-11-20 22:33+0000\n"
-"Last-Translator: Artur Vicedo <artur@softcatala.org>\n"
+"POT-Creation-Date: 2026-11-25 19:38+0000\n"
+"PO-Revision-Date: 2026-12-03 13:13+0000\n"
+"Last-Translator: Xavi Ivars <xavi.ivars@gmail.com>\n"
 "Language-Team: Catalan <tradgnome@softcatala.org>\n"
 "Language: ca@valencia\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Minairó 1.15.0\n"
+"X-Generator: Minairó 1.17.0\n"
 
 #: src/cli/tracker-endpoint.c:58 src/cli/tracker-export.c:46
 #: src/cli/tracker-import.c:46 src/cli/tracker-introspect.c:98
@@ -97,7 +97,7 @@ msgstr "S'està creant un punt extrem HTTP a %s…"
 #: src/cli/tracker-endpoint.c:218 src/cli/tracker-endpoint.c:281
 #: src/cli/tracker-webide.c:100
 msgid "Listening to SPARQL commands. Press Ctrl-C to stop."
-msgstr ""
+msgstr "S'estan escoltant les ordres SPARQL. Premeu Ctrl-C per a parar."
 
 #. Carriage return, so we paper over the ^C
 #: src/cli/tracker-endpoint.c:226 src/cli/tracker-endpoint.c:296
@@ -163,7 +163,7 @@ msgstr "Nom del servei DBus"
 
 #: src/cli/tracker-export.c:54
 msgid "Output results format: “turtle”, “trig” or “json-ld”"
-msgstr "Format del resultat eixint: «turtle», «trig» o «json-ld»"
+msgstr "Format del resultat ixent: «turtle», «trig» o «json-ld»"
 
 #: src/cli/tracker-export.c:55
 msgid "RDF_FORMAT"
@@ -209,7 +209,7 @@ msgstr "No s'ha pogut establir una connexió amb el Tracker"
 #: src/cli/tracker-export.c:184
 #, c-format
 msgid "Unsupported serialization format “%s”\n"
-msgstr "Format de serialització no compatible «%s»\n"
+msgstr "El format de serialització «%s» no és compatible \n"
 
 #: src/cli/tracker-import.c:58
 msgid "Read TriG format which includes named graph information"
@@ -229,11 +229,11 @@ msgstr "Llista tots els prefixos disponibles"
 
 #: src/cli/tracker-introspect.c:118
 msgid "Lists all classes which notify changes in the database"
-msgstr "Llista totes les classes que notifiquin de canvis a la base de dades"
+msgstr "Llista totes les classes que notifiquen de canvis a la base de dades"
 
 #: src/cli/tracker-introspect.c:122
 msgid "List indexes used in database to improve performance"
-msgstr "Llista índexs utilitzats a la base de dades per a millorar el rendiment"
+msgstr "Llista índexs utilitzats a la base de dades per millorar el rendiment"
 
 #: src/cli/tracker-introspect.c:125
 msgid "Retrieve all named graphs"
@@ -244,8 +244,8 @@ msgid ""
 "Describe subclasses, superclasses (can be used with -s to highlight parts of "
 "the tree and -p to show properties)"
 msgstr ""
-"Descriu subclasses, superclasses (es pot utilitzar amb -s per realçar les "
-"parts de l'arbre i -p per mostrar les propietats)"
+"Descriu subclasses, superclasses (es pot utilitzar amb -s per a realçar les "
+"parts de l'arbre i -p per a mostrar les propietats)"
 
 #: src/cli/tracker-introspect.c:130 src/cli/tracker-introspect.c:134
 msgid "CLASS"
@@ -259,7 +259,7 @@ msgstr "Llista totes les propietats disponibles"
 msgid ""
 "Search for a class or property and display more information (e.g. Document)"
 msgstr ""
-"Busca una classe o propietat i mostra'n informació (per exemple «Document»)"
+"Cerca una classe o propietat i mostra'n informació (per exemple «Document»)"
 
 #: src/cli/tracker-introspect.c:138
 msgid "CLASS/PROPERTY"
@@ -277,7 +277,7 @@ msgstr ""
 
 #: src/cli/tracker-introspect.c:853
 msgid "Could not search classes"
-msgstr "No s'han pogut buscar les classes"
+msgstr "No s'han pogut cercar les classes"
 
 #: src/cli/tracker-introspect.c:861 src/cli/tracker-introspect.c:945
 msgid "Classes"
@@ -285,7 +285,7 @@ msgstr "Classes"
 
 #: src/cli/tracker-introspect.c:873
 msgid "Could not search properties"
-msgstr "No s'han pogut buscar les propietats"
+msgstr "No s'han pogut cercar les propietats"
 
 #: src/cli/tracker-introspect.c:881 src/cli/tracker-introspect.c:915
 msgid "Properties"
@@ -362,7 +362,7 @@ msgstr "Consulta i actualitza l'índex utilitzant SPARQL"
 
 #: src/cli/tracker-main.c:75
 msgid "Create a Web IDE to query local databases"
-msgstr "Crea un IDE web per a consultar bases de dades locals"
+msgstr "Crea un IDE web per consultar bases de dades locals"
 
 #: src/cli/tracker-main.c:92
 msgid "Available tinysparql commands are:"
@@ -382,7 +382,7 @@ msgstr "«%s» no és una ordre de «tinysparql». Vegeu «tinysparql --help»"
 #: src/cli/tracker-query.c:64
 msgid "Path to use to run a query or update from file"
 msgstr ""
-"Camí a utilitzar per executar la consulta o actualitzar des d'un fitxer"
+"Camí a utilitzar per a executar la consulta o actualitzar des d'un fitxer"
 
 #: src/cli/tracker-query.c:68
 msgid "SPARQL query"
@@ -460,7 +460,7 @@ msgstr "No es poden utilitzar alhora un fitxer i una consulta"
 
 #: src/cli/tracker-sql.c:49
 msgid "Path to use to run a query from file"
-msgstr "Camí a utilitzar per executar la consulta des d'un fitxer"
+msgstr "Camí a utilitzar per a executar la consulta des d'un fitxer"
 
 #: src/cli/tracker-sql.c:53
 msgid "SQL query"
