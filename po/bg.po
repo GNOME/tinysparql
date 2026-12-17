@@ -42,7 +42,7 @@ msgstr "Име на онтологията за тази крайна точка
 
 #: src/cli/tracker-endpoint.c:70
 msgid "Specify a path to an ontology to be used in this endpoint"
-msgstr "Път към отнологията, която да се ползва от тази крайна точка"
+msgstr "Път към онтологията, която да се ползва от тази крайна точка"
 
 #: src/cli/tracker-endpoint.c:74
 msgid "HTTP port"
@@ -122,7 +122,7 @@ msgstr "Непознати опции"
 #: src/cli/tracker-endpoint.c:652
 #, c-format
 msgid "Opening database at %s…"
-msgstr "Oтваряне на базата от данни при %s…"
+msgstr "Отваряне на базата от данни при %s…"
 
 #: src/cli/tracker-endpoint.c:655
 #, c-format
