@@ -1,0 +1,510 @@
+# Azerbaijani translation for TinySPARQL.
+# Copyright (C) 2026 TinySPARQL's COPYRIGHT HOLDER
+# This file is distributed under the same license as the TinySPARQL package.
+# Ramal Rahimov <jhonaluman@gmail.com>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: TinySPARQL main\n"
+"Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/tinysparql/issues/\n"
+"POT-Creation-Date: 2026-11-25 19:38+0000\n"
+"PO-Revision-Date: 2026-12-26 04:00+0300\n"
+"Last-Translator: Ramal Rahimov <jhonaluman@gmail.com>\n"
+"Language-Team: Azerbaijan Linux Community <https://azelinux.com>\n"
+"Language: az\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: src/cli/tracker-endpoint.c:58 src/cli/tracker-export.c:46
+#: src/cli/tracker-import.c:46 src/cli/tracker-introspect.c:98
+#: src/cli/tracker-query.c:52 src/cli/tracker-sql.c:45
+msgid "Location of the database"
+msgstr "Verilənlər bazasının yeri"
+
+#: src/cli/tracker-endpoint.c:59 src/cli/tracker-endpoint.c:71
+msgid "DIR"
+msgstr "KATALOQ"
+
+#: src/cli/tracker-endpoint.c:62
+msgid "Specify the DBus name of this endpoint"
+msgstr "Bu son nöqtənin DBus adını göstər"
+
+#: src/cli/tracker-endpoint.c:63 src/cli/tracker-endpoint.c:67
+msgid "NAME"
+msgstr "AD"
+
+#: src/cli/tracker-endpoint.c:66
+msgid "Specify the ontology name used in this endpoint"
+msgstr "Bu son nöqtədə istifadə olunan ontologiyanın adını göstər"
+
+#: src/cli/tracker-endpoint.c:70
+msgid "Specify a path to an ontology to be used in this endpoint"
+msgstr "Bu son nöqtədə istifadə olunacaq ontologiyanın yolunu göstər"
+
+#: src/cli/tracker-endpoint.c:74
+msgid "HTTP port"
+msgstr "HTTP portu"
+
+#: src/cli/tracker-endpoint.c:78
+msgid "Whether to only allow HTTP connections in the loopback device"
+msgstr ""
+"HTTP bağlantılarına yalnız loopback cihazında icazə verilib-verilməyəcəyi"
+
+#: src/cli/tracker-endpoint.c:82
+msgid "Use session bus"
+msgstr "Seans şinindən istifadə et"
+
+#: src/cli/tracker-endpoint.c:86
+msgid "Use system bus"
+msgstr "Sistem şinindən istifadə et"
+
+#: src/cli/tracker-endpoint.c:90
+msgid "List SPARQL endpoints available in DBus"
+msgstr "DBus-da əlçatan SPARQL son nöqtələrini sadala"
+
+#: src/cli/tracker-endpoint.c:94
+msgid "List network-local HTTP SPARQL endpoints"
+msgstr "Yerli şəbəkədəki HTTP SPARQL son nöqtələrini sadala"
+
+#. TRANSLATORS: these are commandline arguments
+#: src/cli/tracker-endpoint.c:115
+msgid "--list can only be used with --session or --system"
+msgstr "--list yalnız --session və ya --system ilə istifadə edilə bilər"
+
+#. TRANSLATORS: those are commandline arguments
+#: src/cli/tracker-endpoint.c:121
+msgid "One “ontology” or “ontology-path” option should be provided"
+msgstr "“ontology” və ya “ontology-path” seçimlərindən biri göstərilməlidir"
+
+#. TRANSLATORS: those are commandline arguments
+#: src/cli/tracker-endpoint.c:127
+msgid "--http-port cannot be used with --dbus-service"
+msgstr "--http-port seçimi --dbus-service ilə birlikdə istifadə edilə bilməz"
+
+#: src/cli/tracker-endpoint.c:198
+#, c-format
+msgid "Creating HTTP endpoint at %s…"
+msgstr "HTTP son nöqtəsi yaradılır: %s…"
+
+#: src/cli/tracker-endpoint.c:218 src/cli/tracker-endpoint.c:281
+#: src/cli/tracker-webide.c:100
+msgid "Listening to SPARQL commands. Press Ctrl-C to stop."
+msgstr "SPARQL əmrləri dinlənilir. Dayandırmaq üçün Ctrl-C basın."
+
+#. Carriage return, so we paper over the ^C
+#: src/cli/tracker-endpoint.c:226 src/cli/tracker-endpoint.c:296
+#: src/cli/tracker-webide.c:105
+msgid "Closing connection…"
+msgstr "Bağlantı bağlanır…"
+
+#: src/cli/tracker-endpoint.c:241
+#, c-format
+msgid "Creating endpoint at %s…"
+msgstr "Son nöqtə yaradılır: %s…"
+
+#: src/cli/tracker-endpoint.c:277
+msgid "Could not own DBus name"
+msgstr "DBus adına sahib olmaq mümkün olmadı"
+
+#: src/cli/tracker-endpoint.c:291
+msgid "DBus name lost"
+msgstr "DBus adı itirildi"
+
+#: src/cli/tracker-endpoint.c:609 src/cli/tracker-export.c:219
+#: src/cli/tracker-import.c:201 src/cli/tracker-introspect.c:1030
+#: src/cli/tracker-query.c:490 src/cli/tracker-sql.c:247
+#: src/cli/tracker-webide.c:122 src/portal/tracker-main.c:108
+msgid "Unrecognized options"
+msgstr "Tanınmayan seçimlər"
+
+#: src/cli/tracker-endpoint.c:655
+#, c-format
+msgid "Opening database at %s…"
+msgstr "Verilənlər bazası açılır: %s…"
+
+#: src/cli/tracker-endpoint.c:658
+#, c-format
+msgid "Creating in-memory database"
+msgstr "Yaddaşda verilənlər bazası yaradılır"
+
+#: src/cli/tracker-endpoint.c:688
+#, c-format
+msgid ""
+"New database created. Use the “--dbus-service” option to share this database"
+" on a message bus."
+msgstr ""
+"Yeni verilənlər bazası yaradıldı. Bu verilənlər bazasını mesaj şinində "
+"paylaşmaq üçün “--dbus-service” seçimindən istifadə edin."
+
+#: src/cli/tracker-export.c:47 src/cli/tracker-import.c:47
+#: src/cli/tracker-import.c:62 src/cli/tracker-import.c:63
+#: src/cli/tracker-introspect.c:99 src/cli/tracker-query.c:53
+#: src/cli/tracker-query.c:65 src/cli/tracker-sql.c:46
+#: src/cli/tracker-sql.c:50
+msgid "FILE"
+msgstr "FAYL"
+
+#: src/cli/tracker-export.c:50 src/cli/tracker-import.c:50
+#: src/cli/tracker-introspect.c:102 src/cli/tracker-query.c:56
+msgid "Connects to a DBus service"
+msgstr "DBus xidmətinə qoşulur"
+
+#: src/cli/tracker-export.c:51 src/cli/tracker-import.c:51
+#: src/cli/tracker-introspect.c:103 src/cli/tracker-query.c:57
+msgid "DBus service name"
+msgstr "DBus xidmətinin adı"
+
+#: src/cli/tracker-export.c:54
+msgid "Output results format: “turtle”, “trig” or “json-ld”"
+msgstr "Nəticələrin çıxış formatı: “turtle”, “trig” və ya “json-ld”"
+
+#: src/cli/tracker-export.c:55
+msgid "RDF_FORMAT"
+msgstr "RDF_FORMATI"
+
+#: src/cli/tracker-export.c:58 src/cli/tracker-import.c:54
+#: src/cli/tracker-introspect.c:106 src/cli/tracker-query.c:60
+msgid "Connects to a remote service"
+msgstr "Uzaq xidmətə qoşulur"
+
+#: src/cli/tracker-export.c:59 src/cli/tracker-import.c:55
+#: src/cli/tracker-introspect.c:107 src/cli/tracker-query.c:61
+msgid "Remote service URI"
+msgstr "Uzaq xidmətin URI-si"
+
+#: src/cli/tracker-export.c:62
+msgid "Output TriG format which includes named graph information"
+msgstr ""
+"Adlandırılmış qraf məlumatlarını ehtiva edən TriG formatında çıxış ver"
+
+#: src/cli/tracker-export.c:66 src/cli/tracker-export.c:67
+msgid "IRI"
+msgstr "IRI"
+
+#. TRANSLATORS: Those are commandline arguments
+#: src/cli/tracker-export.c:95 src/cli/tracker-import.c:91
+#: src/cli/tracker-introspect.c:167 src/cli/tracker-query.c:108
+#, c-format
+msgid ""
+"Specify one “--database”, “--dbus-service” or “--remote-service” option"
+msgstr ""
+"“--database”, “--dbus-service” və ya “--remote-service” seçimlərindən birini"
+" göstərin"
+
+#: src/cli/tracker-export.c:121 src/cli/tracker-export.c:142
+#: src/cli/tracker-import.c:130 src/cli/tracker-introspect.c:834
+#: src/cli/tracker-query.c:350
+msgid "No error given"
+msgstr "Xəta göstərilməyib"
+
+#: src/cli/tracker-export.c:141 src/cli/tracker-import.c:129
+#: src/cli/tracker-introspect.c:833 src/cli/tracker-query.c:349
+msgid "Could not establish a connection to Tracker"
+msgstr "Tracker ilə bağlantı qurmaq mümkün olmadı"
+
+#: src/cli/tracker-export.c:184
+#, c-format
+msgid "Unsupported serialization format “%s”\n"
+msgstr "Dəstəklənməyən seriallaşdırma formatı: “%s”\n"
+
+#: src/cli/tracker-import.c:58
+msgid "Read TriG format which includes named graph information"
+msgstr "Adlandırılmış qraf məlumatlarını ehtiva edən TriG formatını oxu"
+
+#: src/cli/tracker-import.c:108 src/cli/tracker-import.c:146
+msgid "Could not run import"
+msgstr "İdxalı icra etmək mümkün olmadı"
+
+#: src/cli/tracker-introspect.c:110
+msgid "Lists all available classes"
+msgstr "Mövcud bütün sinifləri sadalayır"
+
+#: src/cli/tracker-introspect.c:114
+msgid "Lists all available prefixes"
+msgstr "Mövcud bütün prefiksləri sadalayır"
+
+#: src/cli/tracker-introspect.c:118
+msgid "Lists all classes which notify changes in the database"
+msgstr ""
+"Verilənlər bazasındakı dəyişiklikləri bildirən bütün sinifləri sadalayır"
+
+#: src/cli/tracker-introspect.c:122
+msgid "List indexes used in database to improve performance"
+msgstr ""
+"Verilənlər bazasında məhsuldarlığı artırmaq üçün istifadə olunan indeksləri "
+"sadala"
+
+#: src/cli/tracker-introspect.c:125
+msgid "Retrieve all named graphs"
+msgstr "Bütün adlandırılmış qrafları al"
+
+#: src/cli/tracker-introspect.c:129
+msgid ""
+"Describe subclasses, superclasses (can be used with -s to highlight parts of"
+" the tree and -p to show properties)"
+msgstr ""
+"Alt sinifləri və üst sinifləri təsvir et (ağacın hissələrini vurğulamaq üçün"
+" -s, xüsusiyyətləri göstərmək üçün -p ilə istifadə edilə bilər)"
+
+#: src/cli/tracker-introspect.c:130 src/cli/tracker-introspect.c:134
+msgid "CLASS"
+msgstr "SİNİF"
+
+#: src/cli/tracker-introspect.c:133
+msgid "Lists all available properties"
+msgstr "Mövcud bütün xüsusiyyətləri sadalayır"
+
+#: src/cli/tracker-introspect.c:137
+msgid ""
+"Search for a class or property and display more information (e.g. Document)"
+msgstr ""
+"Sinif və ya xüsusiyyət axtar və daha çox məlumat göstər (məs. Document)"
+
+#: src/cli/tracker-introspect.c:138
+msgid "CLASS/PROPERTY"
+msgstr "SİNİF/XÜSUSİYYƏT"
+
+#: src/cli/tracker-introspect.c:721
+msgid "Could not create tree: subclass query failed"
+msgstr "Ağacı yaratmaq mümkün olmadı: alt sinif sorğusu uğursuz oldu"
+
+#: src/cli/tracker-introspect.c:770
+msgid "Could not create tree: class properties query failed"
+msgstr ""
+"Ağacı yaratmaq mümkün olmadı: sinif xüsusiyyətləri sorğusu uğursuz oldu"
+
+#: src/cli/tracker-introspect.c:853
+msgid "Could not search classes"
+msgstr "Sinifləri axtarmaq mümkün olmadı"
+
+#: src/cli/tracker-introspect.c:861 src/cli/tracker-introspect.c:945
+msgid "Classes"
+msgstr "Siniflər"
+
+#: src/cli/tracker-introspect.c:873
+msgid "Could not search properties"
+msgstr "Xüsusiyyətləri axtarmaq mümkün olmadı"
+
+#: src/cli/tracker-introspect.c:881 src/cli/tracker-introspect.c:915
+msgid "Properties"
+msgstr "Xüsusiyyətlər"
+
+#: src/cli/tracker-introspect.c:907
+msgid "Could not list properties"
+msgstr "Xüsusiyyətləri sadalamaq mümkün olmadı"
+
+#: src/cli/tracker-introspect.c:923
+msgid "Namespaces"
+msgstr "Ad fəzaları"
+
+#: src/cli/tracker-introspect.c:937
+msgid "Could not list classes"
+msgstr "Sinifləri sadalamaq mümkün olmadı"
+
+#: src/cli/tracker-introspect.c:957
+msgid "Could not find notify classes"
+msgstr "Bildirən sinifləri tapmaq mümkün olmadı"
+
+#: src/cli/tracker-introspect.c:965
+msgid "Notifies"
+msgstr "Bildirənlər"
+
+#: src/cli/tracker-introspect.c:977
+msgid "Could not find indexed properties"
+msgstr "İndekslənmiş xüsusiyyətləri tapmaq mümkün olmadı"
+
+#: src/cli/tracker-introspect.c:985
+msgid "Indexes"
+msgstr "İndekslər"
+
+#: src/cli/tracker-introspect.c:997
+msgid "Could not list named graphs"
+msgstr "Adlandırılmış qrafları sadalamaq mümkün olmadı"
+
+#: src/cli/tracker-introspect.c:1005
+msgid "Named graphs"
+msgstr "Adlandırılmış qraflar"
+
+#: src/cli/tracker-introspect.c:1039
+msgid ""
+"The --list-properties argument can only be empty when used with the --tree "
+"argument"
+msgstr ""
+"--list-properties arqumenti yalnız --tree arqumenti ilə istifadə edildikdə "
+"boş ola bilər"
+
+#: src/cli/tracker-main.c:69
+msgid "Get help on how to use TinySPARQL and any of these commands"
+msgstr "TinySPARQL-dən və bu əmrlərdən istifadə haqqında kömək al"
+
+#: src/cli/tracker-main.c:70
+msgid "Create a SPARQL endpoint"
+msgstr "SPARQL son nöqtəsi yarat"
+
+#: src/cli/tracker-main.c:71
+msgid "Export data from a TinySPARQL database"
+msgstr "TinySPARQL verilənlər bazasından verilənləri ixrac et"
+
+#: src/cli/tracker-main.c:72
+msgid "Import data into a TinySPARQL database"
+msgstr "TinySPARQL verilənlər bazasına verilənləri idxal et"
+
+#: src/cli/tracker-main.c:73
+msgid "Introspect a SPARQL endpoint"
+msgstr "SPARQL son nöqtəsini araşdır"
+
+#: src/cli/tracker-main.c:74
+msgid "Query and update the index using SPARQL"
+msgstr "SPARQL ilə indeksə sorğu göndər və onu yenilə"
+
+#: src/cli/tracker-main.c:75
+msgid "Create a Web IDE to query local databases"
+msgstr "Yerli verilənlər bazalarına sorğu göndərmək üçün veb IDE yarat"
+
+#: src/cli/tracker-main.c:92
+msgid "Available tinysparql commands are:"
+msgstr "Mövcud tinysparql əmrləri:"
+
+#: src/cli/tracker-main.c:111
+msgid "See “tinysparql help <command>” to read about a specific subcommand."
+msgstr ""
+"Müəyyən alt əmr haqqında oxumaq üçün “tinysparql help <command>” əmrinə "
+"baxın."
+
+#: src/cli/tracker-main.c:154
+#, c-format
+msgid "“%s” is not a tinysparql command. See “tinysparql --help”"
+msgstr "“%s” tinysparql əmri deyil. Bax: “tinysparql --help”"
+
+#: src/cli/tracker-query.c:64
+msgid "Path to use to run a query or update from file"
+msgstr "Fayldan sorğu və ya yeniləmə icra etmək üçün istifadə olunacaq yol"
+
+#: src/cli/tracker-query.c:68
+msgid "SPARQL query"
+msgstr "SPARQL sorğusu"
+
+#: src/cli/tracker-query.c:69
+msgid "SPARQL"
+msgstr "SPARQL"
+
+#: src/cli/tracker-query.c:72
+msgid "This is used with --query and for database updates only."
+msgstr ""
+"Bu, --query ilə və yalnız verilənlər bazası yeniləmələri üçün istifadə "
+"olunur."
+
+#: src/cli/tracker-query.c:76
+msgid "Provides an argument for a query parameter."
+msgstr "Sorğu parametri üçün arqument təqdim edir."
+
+#: src/cli/tracker-query.c:77
+msgid "PARAMETER:TYPE:VALUE"
+msgstr "PARAMETR:NÖV:DƏYƏR"
+
+#. To translators: This is to say there are no
+#. * search results found. We use a "foo: None"
+#. * with multiple print statements, where "foo"
+#. * may be Music or Images, etc.
+#: src/cli/tracker-query.c:219 src/cli/tracker-query.c:267
+msgid "None"
+msgstr "Heç biri"
+
+#: src/cli/tracker-query.c:287
+#, c-format
+msgid "Invalid argument string %s"
+msgstr "Etibarsız arqument sətri: %s"
+
+#: src/cli/tracker-query.c:297
+#, c-format
+msgid "Invalid parameter type for argument %s"
+msgstr "%s arqumenti üçün parametr növü etibarsızdır"
+
+#: src/cli/tracker-query.c:365
+msgid "Could not get UTF-8 path from path"
+msgstr "Yoldan UTF-8 yolunu almaq mümkün olmadı"
+
+#: src/cli/tracker-query.c:376 src/cli/tracker-sql.c:75
+msgid "Could not read file"
+msgstr "Faylı oxumaq mümkün olmadı"
+
+#: src/cli/tracker-query.c:407
+msgid "Could not run update"
+msgstr "Yeniləməni icra etmək mümkün olmadı"
+
+#: src/cli/tracker-query.c:414
+msgid "Done"
+msgstr "Hazırdır"
+
+#: src/cli/tracker-query.c:433 src/cli/tracker-sql.c:134
+#: src/cli/tracker-sql.c:169
+msgid "Could not run query"
+msgstr "Sorğunu icra etmək mümkün olmadı"
+
+#: src/cli/tracker-query.c:442 src/cli/tracker-query.c:444
+msgid "No results found matching your query"
+msgstr "Sorğunuza uyğun nəticə tapılmadı"
+
+#: src/cli/tracker-query.c:442 src/cli/tracker-query.c:444
+#: src/cli/tracker-sql.c:141
+msgid "Results"
+msgstr "Nəticələr"
+
+#: src/cli/tracker-query.c:502 src/cli/tracker-sql.c:258
+msgid "File and query can not be used together"
+msgstr "Fayl və sorğu birlikdə istifadə edilə bilməz"
+
+#: src/cli/tracker-sql.c:49
+msgid "Path to use to run a query from file"
+msgstr "Fayldan sorğu icra etmək üçün istifadə olunacaq yol"
+
+#: src/cli/tracker-sql.c:53
+msgid "SQL query"
+msgstr "SQL sorğusu"
+
+#: src/cli/tracker-sql.c:54
+msgid "SQL"
+msgstr "SQL"
+
+#: src/cli/tracker-sql.c:109
+msgid "Failed to initialize data manager"
+msgstr "Verilənlər menecerini işə hazırlamaq mümkün olmadı"
+
+#: src/cli/tracker-sql.c:177
+msgid "Empty result set"
+msgstr "Boş nəticə dəsti"
+
+#: src/cli/tracker-sql.c:256
+msgid "A database path must be specified"
+msgstr "Verilənlər bazasının yolu göstərilməlidir"
+
+#. Translators: this is a HTTP port
+#: src/cli/tracker-webide.c:40
+msgid "Port to listen on"
+msgstr "Dinləniləcək port"
+
+#. Translators: this is a HTTP port
+#: src/cli/tracker-webide.c:50
+msgid "Port not specified"
+msgstr "Port göstərilməyib"
+
+#. Translators: This will point to a local HTTP address
+#: src/cli/tracker-webide.c:81
+#, c-format
+msgid "Creating Web IDE at %s…"
+msgstr "Veb IDE yaradılır: %s…"
+
+#. Translators: this is a '|' (U+007C) separated list of common
+#. * title beginnings. Meant to be skipped for sorting purposes,
+#. * case doesn't matter. Given English media is quite common, it is
+#. * advised to leave the untranslated articles in addition to
+#. * the translated ones.
+#: src/libtinysparql/core/tracker-collation.c:116
+msgid "the|a|an"
+msgstr "the|a|an"
+
+#: src/portal/tracker-main.c:51
+msgid "Version"
+msgstr "Versiya"
